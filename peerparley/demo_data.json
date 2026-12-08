@@ -1,0 +1,1988 @@
+{
+ "course": "DEMO 301",
+ "contacts": [
+  {
+   "FirstName": "Casey",
+   "LastName": "Samplefield",
+   "PrimaryEmail": "casey.samplefield@example.edu",
+   "ExternalDataReference": 1,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Aspen",
+   "Number on Team": 4,
+   "Team Member 1": "Casey Samplefield",
+   "Team Member 2": "Jordan Testwell",
+   "Team Member 3": "Morgan Demoski",
+   "Team Member 4": "Riley Placeholder",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Jordan",
+   "LastName": "Testwell",
+   "PrimaryEmail": "jordan.testwell@example.edu",
+   "ExternalDataReference": 2,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Aspen",
+   "Number on Team": 4,
+   "Team Member 1": "Casey Samplefield",
+   "Team Member 2": "Jordan Testwell",
+   "Team Member 3": "Morgan Demoski",
+   "Team Member 4": "Riley Placeholder",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Morgan",
+   "LastName": "Demoski",
+   "PrimaryEmail": "morgan.demoski@example.edu",
+   "ExternalDataReference": 3,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Aspen",
+   "Number on Team": 4,
+   "Team Member 1": "Casey Samplefield",
+   "Team Member 2": "Jordan Testwell",
+   "Team Member 3": "Morgan Demoski",
+   "Team Member 4": "Riley Placeholder",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Riley",
+   "LastName": "Placeholder",
+   "PrimaryEmail": "riley.placeholder@example.edu",
+   "ExternalDataReference": 4,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Aspen",
+   "Number on Team": 4,
+   "Team Member 1": "Casey Samplefield",
+   "Team Member 2": "Jordan Testwell",
+   "Team Member 3": "Morgan Demoski",
+   "Team Member 4": "Riley Placeholder",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Avery",
+   "LastName": "Mockford",
+   "PrimaryEmail": "avery.mockford@example.edu",
+   "ExternalDataReference": 5,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Birch",
+   "Number on Team": 4,
+   "Team Member 1": "Avery Mockford",
+   "Team Member 2": "Blake Specimen",
+   "Team Member 3": "Dana Prototype",
+   "Team Member 4": "Emerson Templeton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Blake",
+   "LastName": "Specimen",
+   "PrimaryEmail": "blake.specimen@example.edu",
+   "ExternalDataReference": 6,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Birch",
+   "Number on Team": 4,
+   "Team Member 1": "Avery Mockford",
+   "Team Member 2": "Blake Specimen",
+   "Team Member 3": "Dana Prototype",
+   "Team Member 4": "Emerson Templeton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Dana",
+   "LastName": "Prototype",
+   "PrimaryEmail": "dana.prototype@example.edu",
+   "ExternalDataReference": 7,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Birch",
+   "Number on Team": 4,
+   "Team Member 1": "Avery Mockford",
+   "Team Member 2": "Blake Specimen",
+   "Team Member 3": "Dana Prototype",
+   "Team Member 4": "Emerson Templeton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Emerson",
+   "LastName": "Templeton",
+   "PrimaryEmail": "emerson.templeton@example.edu",
+   "ExternalDataReference": 8,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Birch",
+   "Number on Team": 4,
+   "Team Member 1": "Avery Mockford",
+   "Team Member 2": "Blake Specimen",
+   "Team Member 3": "Dana Prototype",
+   "Team Member 4": "Emerson Templeton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Finley",
+   "LastName": "Draftworth",
+   "PrimaryEmail": "finley.draftworth@example.edu",
+   "ExternalDataReference": 9,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Cedar",
+   "Number on Team": 4,
+   "Team Member 1": "Finley Draftworth",
+   "Team Member 2": "Harper Simulus",
+   "Team Member 3": "Kendall Fauxman",
+   "Team Member 4": "Logan Exampleton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Harper",
+   "LastName": "Simulus",
+   "PrimaryEmail": "harper.simulus@example.edu",
+   "ExternalDataReference": 10,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Cedar",
+   "Number on Team": 4,
+   "Team Member 1": "Finley Draftworth",
+   "Team Member 2": "Harper Simulus",
+   "Team Member 3": "Kendall Fauxman",
+   "Team Member 4": "Logan Exampleton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Kendall",
+   "LastName": "Fauxman",
+   "PrimaryEmail": "kendall.fauxman@example.edu",
+   "ExternalDataReference": 11,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Cedar",
+   "Number on Team": 4,
+   "Team Member 1": "Finley Draftworth",
+   "Team Member 2": "Harper Simulus",
+   "Team Member 3": "Kendall Fauxman",
+   "Team Member 4": "Logan Exampleton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Logan",
+   "LastName": "Exampleton",
+   "PrimaryEmail": "logan.exampleton@example.edu",
+   "ExternalDataReference": 12,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Cedar",
+   "Number on Team": 4,
+   "Team Member 1": "Finley Draftworth",
+   "Team Member 2": "Harper Simulus",
+   "Team Member 3": "Kendall Fauxman",
+   "Team Member 4": "Logan Exampleton",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Quinn",
+   "LastName": "Dummington",
+   "PrimaryEmail": "quinn.dummington@example.edu",
+   "ExternalDataReference": 13,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Douglas",
+   "Number on Team": 4,
+   "Team Member 1": "Quinn Dummington",
+   "Team Member 2": "Reese Trialby",
+   "Team Member 3": "Sawyer Pretendo",
+   "Team Member 4": "Tatum Benchmark",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Reese",
+   "LastName": "Trialby",
+   "PrimaryEmail": "reese.trialby@example.edu",
+   "ExternalDataReference": 14,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Douglas",
+   "Number on Team": 4,
+   "Team Member 1": "Quinn Dummington",
+   "Team Member 2": "Reese Trialby",
+   "Team Member 3": "Sawyer Pretendo",
+   "Team Member 4": "Tatum Benchmark",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Sawyer",
+   "LastName": "Pretendo",
+   "PrimaryEmail": "sawyer.pretendo@example.edu",
+   "ExternalDataReference": 15,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Douglas",
+   "Number on Team": 4,
+   "Team Member 1": "Quinn Dummington",
+   "Team Member 2": "Reese Trialby",
+   "Team Member 3": "Sawyer Pretendo",
+   "Team Member 4": "Tatum Benchmark",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  },
+  {
+   "FirstName": "Tatum",
+   "LastName": "Benchmark",
+   "PrimaryEmail": "tatum.benchmark@example.edu",
+   "ExternalDataReference": 16,
+   "Class": "Operations Management (Demo)",
+   "Section": "01",
+   "Team": "Douglas",
+   "Number on Team": 4,
+   "Team Member 1": "Quinn Dummington",
+   "Team Member 2": "Reese Trialby",
+   "Team Member 3": "Sawyer Pretendo",
+   "Team Member 4": "Tatum Benchmark",
+   "Team Member 5": "",
+   "Team Member 6": "",
+   "Team Member 7": "",
+   "Team Member 8": "",
+   "Team Member 9": "",
+   "Team Member 10": ""
+  }
+ ],
+ "evals": [
+  {
+   "eval_no": "1",
+   "title": "Peer Evaluation — Midterm",
+   "opens_days": -21,
+   "closes_days": -14,
+   "teams": [
+    {
+     "team": "Aspen",
+     "names": [
+      "Casey Samplefield",
+      "Jordan Testwell",
+      "Morgan Demoski",
+      "Riley Placeholder"
+     ],
+     "answers": {
+      "Jordan Testwell": {
+       "Jordan Testwell": {
+        "r": [
+         6,
+         7,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Casey Samplefield": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 38,
+        "contrib": "Casey built the demand forecasting spreadsheet and cleaned three years of order data before anyone else had started. Her charts became the backbone of our final report and presentation.",
+        "improve": "Casey could share her analysis earlier in the week so the rest of us have time to review it. A short walkthrough of the model at our Tuesday meeting would help everyone use it."
+       },
+       "Riley Placeholder": {
+        "r": [
+         6,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 36,
+        "contrib": "Riley wrote the process improvement section and edited the whole report so it read in one voice. His interview notes from the warehouse manager gave us our best evidence.",
+        "improve": "Riley should speak up more during meetings, because his ideas were often better than the ones we went with. Volunteering to lead one section of the presentation would be a good next step."
+       },
+       "Morgan Demoski": {
+        "r": [
+         4,
+         3,
+         3,
+         3
+        ],
+        "rank": 3,
+        "usd": 26,
+        "contrib": "Morgan found two useful industry sources on lean inventory and drafted the first version of the introduction. The slide template Morgan created was clean and easy to use.",
+        "improve": "Morgan missed two of our four planning meetings and submitted the cost section a day after our internal deadline. Attending every meeting and telling the team early when a task is slipping would make a big difference."
+       },
+       "self": "I set up our weekly meeting schedule and shared task tracker, built the capacity model, and assembled the final report and slide deck. I also coordinated our practice run before the presentation.",
+       "conf": "The team worked well overall. Morgan's late cost section forced Casey and me to rework the budget the night before the deadline."
+      },
+      "Casey Samplefield": {
+       "Casey Samplefield": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Jordan Testwell": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 42,
+        "contrib": "Jordan organized the entire project, set up our task tracker, and built the capacity model that tied our analysis together. Jordan also led the practice presentation and gave each of us specific notes.",
+        "improve": "Jordan sometimes takes on too many tasks personally instead of delegating them. Assigning clearer owners for each deliverable would spread the workload and reduce last-minute pressure."
+       },
+       "Riley Placeholder": {
+        "r": [
+         6,
+         6,
+         7,
+         5
+        ],
+        "rank": 2,
+        "usd": 35,
+        "contrib": "Riley conducted the warehouse interview and turned the notes into a clear current-state process map. His editing made our report much more readable and professional.",
+        "improve": "Riley could check in with the group more often between meetings. Posting short progress updates in our team chat would help us coordinate the sections he is responsible for."
+       },
+       "Morgan Demoski": {
+        "r": [
+         4,
+         2,
+         3,
+         3
+        ],
+        "rank": 3,
+        "usd": 23,
+        "contrib": "Morgan researched lean inventory practices and found two good sources we cited in the introduction. The slide template Morgan designed gave our deck a consistent look.",
+        "improve": "Morgan needs to meet the deadlines the team agrees on; the cost section arrived late and had calculation errors we had to fix. Reviewing work before submitting it and attending planning meetings would help a lot."
+       },
+       "self": "I collected and cleaned the order history data, built the demand forecast spreadsheet, and produced most of the charts in the report. I also rebuilt the cost calculations when we found errors.",
+       "conf": "Jordan carried a lot of the coordination load. I would like Morgan to be more engaged on the next project."
+      },
+      "Riley Placeholder": {
+       "Riley Placeholder": {
+        "r": [
+         5,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Jordan Testwell": {
+        "r": [
+         7,
+         7,
+         6,
+         7
+        ],
+        "rank": 1,
+        "usd": 40,
+        "contrib": "Jordan kept us on schedule with a weekly plan and built the capacity model we presented. Jordan also assembled the final report and made sure every section was formatted consistently.",
+        "improve": "Jordan could give the rest of us more time to review drafts before they are submitted. Sharing the assembled report a day earlier would let us catch small errors."
+       },
+       "Casey Samplefield": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 37,
+        "contrib": "Casey turned a messy order data file into a reliable demand forecast and created clear charts for the report. Her analysis gave our recommendations real numerical support.",
+        "improve": "Casey could explain her spreadsheet logic in a short written note so others can update it. Documenting the formulas would make the model easier for the team to maintain."
+       },
+       "Morgan Demoski": {
+        "r": [
+         3,
+         3,
+         4,
+         3
+        ],
+        "rank": 3,
+        "usd": 23,
+        "contrib": "Morgan designed our slide template and drafted part of the introduction using two solid research sources. When Morgan did attend, the comments on our process map were helpful.",
+        "improve": "Morgan should attend every team meeting and deliver assigned sections by the agreed deadline. Letting the team know early about schedule conflicts would allow us to plan around them."
+       },
+       "self": "I interviewed the warehouse manager, wrote the process improvement section, drew the current-state process map, and edited the full report for clarity and consistency.",
+       "conf": "Morgan missed two meetings without telling us in advance. Otherwise the team communicated well."
+      },
+      "Morgan Demoski": {
+       "Jordan Testwell": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 34,
+        "contrib": "Good leader.",
+        "improve": "Nothing really."
+       },
+       "Casey Samplefield": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Did the data.",
+        "improve": "Keep it up."
+       },
+       "Riley Placeholder": {
+        "r": [
+         5,
+         5,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 33,
+        "contrib": "Wrote stuff.",
+        "improve": "Talk more."
+       },
+       "Morgan Demoski": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "self": "I did the research, made the slide template, and wrote the cost section.",
+       "conf": ""
+      }
+     }
+    },
+    {
+     "team": "Birch",
+     "names": [
+      "Avery Mockford",
+      "Blake Specimen",
+      "Dana Prototype",
+      "Emerson Templeton"
+     ],
+     "answers": {
+      "Avery Mockford": {
+       "Avery Mockford": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 34,
+        "contrib": "Blake designed our customer survey and analyzed the 120 responses, which gave the recommendations their evidence. Blake also kept clear meeting notes that everyone relied on.",
+        "improve": "Blake could share survey results in smaller pieces as they come in rather than all at once. That would let the rest of us start writing our sections sooner."
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Dana built the process flow diagrams and wrote the methods section with careful citations. Her diagrams made our presentation much easier to follow.",
+        "improve": "Dana could volunteer for the presentation itself next time, because she understands the process better than any of us. Practicing one slide with the team would build confidence."
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         6,
+         5,
+         6
+        ],
+        "rank": 3,
+        "usd": 33,
+        "contrib": "Emerson negotiated access to the campus dining operation and arranged both site visits. Emerson also drafted the executive summary and proofread the final report.",
+        "improve": "Emerson could post updates in our team chat between meetings so we know where tasks stand. A quick message when a draft is ready would help us plan reviews."
+       },
+       "self": "I coordinated our schedule, built the capacity spreadsheet, and wrote the recommendations section with the team's input.",
+       "conf": "This was a very good team. Everyone did their part and we resolved disagreements quickly."
+      },
+      "Blake Specimen": {
+       "Avery Mockford": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 33,
+        "contrib": "Avery kept the project on schedule and built the capacity spreadsheet that drove our analysis. Avery also wrote the recommendations section and connected it clearly to our data.",
+        "improve": "Avery could delegate more of the formatting work instead of doing it late at night. Assigning a final reviewer each week would spread that load across the team."
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 34,
+        "contrib": "Dana produced the process flow diagrams and the methods section, and her careful editing caught several errors in our data tables. Her work raised the quality of the whole report.",
+        "improve": "Dana could speak up earlier when she disagrees with a decision, since her concerns usually turned out to be right. Raising them at the meeting would save rework."
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         6,
+         6,
+         5
+        ],
+        "rank": 3,
+        "usd": 33,
+        "contrib": "Emerson arranged our site visits and interviewed the dining operations manager. The interview notes Emerson prepared gave us the problem statement for the project.",
+        "improve": "Emerson could respond to team messages a little faster, especially in the final week. Setting a daily check-in time would make coordination easier."
+       },
+       "self": "I designed and ran the customer survey, analyzed the responses, and took notes at every team meeting.",
+       "conf": "No concerns. Emerson was busy with work in the last week but still delivered."
+      },
+      "Dana Prototype": {
+       "Avery Mockford": {
+        "r": [
+         6,
+         7,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 35,
+        "contrib": "Avery organized our timeline and the capacity spreadsheet, and kept the team focused when we drifted. Avery's recommendations section tied all of our analysis together.",
+        "improve": "Avery could give drafts to the team a day earlier so we have time to review them. Building review time into the schedule would reduce last-minute edits."
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Blake created and analyzed the customer survey and prepared clear charts of the results. Blake's meeting notes kept us organized and accountable.",
+        "improve": "Blake could explain the survey analysis steps in a short document so others can check the numbers. That would make the results easier to defend in the presentation."
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         5,
+         6,
+         6
+        ],
+        "rank": 3,
+        "usd": 32,
+        "contrib": "Emerson secured our site visits, conducted the manager interview, and drafted the executive summary. Emerson's proofreading improved the final report.",
+        "improve": "Emerson could take on one analysis task next time to balance the workload. Pairing with Blake on the survey data would be a good way to start."
+       },
+       "self": "I created the process flow diagrams, wrote the methods section, and edited the data tables for accuracy.",
+       "conf": "Great team. No issues to report."
+      }
+     }
+    },
+    {
+     "team": "Cedar",
+     "names": [
+      "Finley Draftworth",
+      "Harper Simulus",
+      "Kendall Fauxman",
+      "Logan Exampleton"
+     ],
+     "answers": {
+      "Finley Draftworth": {
+       "Finley Draftworth": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Harper Simulus": {
+        "r": [
+         7,
+         7,
+         6,
+         7
+        ],
+        "rank": 1,
+        "usd": 38,
+        "contrib": "Harper built the full cost model and rebuilt it when the client changed the scope. Harper also presented the financial section and answered every question from the panel.",
+        "improve": "Harper could ask for help sooner when the workload spikes instead of taking everything on. Splitting the model into parts others can update would reduce the pressure."
+       },
+       "Kendall Fauxman": {
+        "r": [
+         5,
+         5,
+         5,
+         5
+        ],
+        "rank": 2,
+        "usd": 30,
+        "contrib": "Kendall researched the supplier options and wrote the comparison table in our report. Kendall's research found the supplier we ended up recommending.",
+        "improve": "Kendall could keep disagreements about tasks inside our meetings instead of in the group chat. Talking them through face to face would keep the team calmer."
+       },
+       "Logan Exampleton": {
+        "r": [
+         5,
+         6,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 32,
+        "contrib": "Logan formatted the report, built the slide deck, and kept our shared folder organized. Logan's slides looked professional and consistent.",
+        "improve": "Logan could contribute more to the analysis rather than mainly the formatting. Taking ownership of one data section would deepen Logan's role."
+       },
+       "self": "I led our weekly meetings, wrote the implementation plan, and coordinated with the client contact.",
+       "conf": "Kendall and Harper clashed over the budget section and it got tense in the group chat. Harper's work was strong throughout."
+      },
+      "Harper Simulus": {
+       "Finley Draftworth": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Finley ran our meetings, wrote the implementation plan, and handled every conversation with the client. Finley kept the team calm when the scope changed.",
+        "improve": "Finley could set firmer deadlines for drafts so the final week is less rushed. A shared calendar with due dates would help everyone plan."
+       },
+       "Harper Simulus": {
+        "r": [
+         6,
+         6,
+         7,
+         6
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Kendall Fauxman": {
+        "r": [
+         4,
+         5,
+         5,
+         4
+        ],
+        "rank": 3,
+        "usd": 30,
+        "contrib": "Kendall found and compared the supplier options and wrote that section of the report. The supplier research was thorough and well sourced.",
+        "improve": "Kendall could give feedback on other people's work more constructively, especially in the group chat. Suggesting a specific fix instead of only criticism would help the team."
+       },
+       "Logan Exampleton": {
+        "r": [
+         6,
+         6,
+         5,
+         5
+        ],
+        "rank": 2,
+        "usd": 34,
+        "contrib": "Logan built our slide deck and formatted the final report so it looked polished. Logan also organized our shared files so nothing was lost.",
+        "improve": "Logan could take a larger share of the analysis next time. Reviewing the cost model with me would be a good place to start."
+       },
+       "self": "I built and rebuilt the cost model, wrote the financial analysis, and presented the financial section.",
+       "conf": "There was some conflict with Kendall over the budget. I tried to resolve it, but it affected the team for about a week."
+      },
+      "Kendall Fauxman": {
+       "Finley Draftworth": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 60,
+        "contrib": "Finley led the meetings and wrote the implementation plan. Finley handled the client well.",
+        "improve": "Finley could have stepped in sooner when the budget section went off track. Making a decision quickly would have saved us time."
+       },
+       "Harper Simulus": {
+        "r": [
+         2,
+         3,
+         3,
+         2
+        ],
+        "rank": 3,
+        "usd": 10,
+        "contrib": "Harper did the cost model.",
+        "improve": "Harper was useless on the budget and ignored everyone else's ideas. Listening to the team before changing shared work would help."
+       },
+       "Kendall Fauxman": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Logan Exampleton": {
+        "r": [
+         5,
+         5,
+         5,
+         5
+        ],
+        "rank": 2,
+        "usd": 30,
+        "contrib": "Logan made the slides and formatted the report. The deck looked good.",
+        "improve": "Logan could do more of the actual analysis. Picking one section to own would help."
+       },
+       "self": "I researched the suppliers, wrote the supplier comparison, and pushed the team to revisit the budget assumptions.",
+       "conf": "Harper and I do not get along. Harper rewrote my part of the budget without asking me."
+      },
+      "Logan Exampleton": {
+       "Finley Draftworth": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 35,
+        "contrib": "Finley organized the team, ran the meetings, and wrote the implementation plan. Finley was our main contact with the client and handled the scope change well.",
+        "improve": "Finley could share meeting agendas a day in advance so we come prepared. That would make our meetings shorter and more focused."
+       },
+       "Harper Simulus": {
+        "r": [
+         7,
+         7,
+         7,
+         6
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Harper built and rebuilt the cost model and delivered the financial presentation. Harper's analysis was the strongest part of our final report.",
+        "improve": "Harper could explain changes to shared sections before making them. A short note in the chat when editing someone else's work would avoid conflict."
+       },
+       "Kendall Fauxman": {
+        "r": [
+         5,
+         5,
+         5,
+         4
+        ],
+        "rank": 3,
+        "usd": 29,
+        "contrib": "Kendall researched the supplier options and wrote a clear comparison table. Kendall's research identified the supplier we recommended.",
+        "improve": "Kendall could handle disagreements more calmly and privately. Bringing concerns to Finley first would keep the group chat productive."
+       },
+       "Logan Exampleton": {
+        "r": [
+         5,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "self": "I built the slide deck, formatted the report, and managed our shared folder and file versions.",
+       "conf": "The budget argument between Kendall and Harper was uncomfortable. I think Harper did most of the real analysis."
+      }
+     }
+    },
+    {
+     "team": "Douglas",
+     "names": [
+      "Quinn Dummington",
+      "Reese Trialby",
+      "Sawyer Pretendo",
+      "Tatum Benchmark"
+     ],
+     "answers": {
+      "Quinn Dummington": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 48,
+        "contrib": "Reese ran the inventory simulation and wrote the results section, including the sensitivity analysis. Reese's charts were the clearest in the report.",
+        "improve": "Reese could take the lead in one of our client meetings next time. Reese knows the analysis well enough to answer the hard questions."
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 47,
+        "contrib": "Sawyer collected the demand data, cleaned it, and built the forecast model that fed our simulation. Sawyer also covered most of Tatum's assigned tasks.",
+        "improve": "Sawyer could document the data cleaning steps so the forecast can be reproduced. A one-page note with the formulas would be enough."
+       },
+       "Tatum Benchmark": {
+        "r": [
+         2,
+         1,
+         3,
+         1
+        ],
+        "rank": 3,
+        "usd": 5,
+        "contrib": "Tatum attended the first two meetings and helped choose the project topic. Tatum's early research on safety stock was useful.",
+        "improve": "Tatum missed every meeting after week three and did not deliver the assigned literature review. Telling the team about schedule problems early would let us adjust the plan."
+       },
+       "self": "I led the project, built the simulation framework with Reese, wrote the introduction and conclusion, and delivered most of the final presentation.",
+       "conf": "Tatum disappeared after week three. Sawyer and I split Tatum's literature review between us."
+      },
+      "Reese Trialby": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 52,
+        "contrib": "Quinn led the whole project, set up the simulation framework, and delivered most of the final presentation. Quinn reorganized our plan when Tatum stopped attending.",
+        "improve": "Quinn could share more of the presentation with the rest of us to build our skills. Assigning each person a full section would help."
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         7,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 44,
+        "contrib": "Sawyer built the demand forecast and took over Tatum's literature review without complaint. Sawyer's data work made the simulation possible.",
+        "improve": "Sawyer could ask for help when taking on extra work instead of doing it all alone. Splitting the extra review with the team would have been fairer."
+       },
+       "Tatum Benchmark": {
+        "r": [
+         2,
+         1,
+         2,
+         1
+        ],
+        "rank": 3,
+        "usd": 4,
+        "contrib": "Tatum helped pick the topic and found two early articles on safety stock. That research was used in our introduction.",
+        "improve": "Tatum needs to attend meetings and complete assigned tasks or tell the team early when that is not possible. We heard nothing from Tatum for six weeks."
+       },
+       "self": "I ran the inventory simulation, wrote the results and sensitivity analysis sections, and made the results charts.",
+       "conf": "Tatum did not respond to any messages after week three."
+      },
+      "Sawyer Pretendo": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 50,
+        "contrib": "Quinn coordinated the project from start to finish, built the simulation framework, and kept us on track after we lost a member. Quinn's presentation was excellent.",
+        "improve": "Quinn could build a little more slack into the schedule for surprises. Planning a buffer week would reduce stress at the end."
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 44,
+        "contrib": "Reese ran the simulation and wrote the results section with a careful sensitivity analysis. Reese's charts explained the findings clearly.",
+        "improve": "Reese could review other sections before submission, since Reese catches errors quickly. A final proofreading pass would improve the report."
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Tatum Benchmark": {
+        "r": [
+         2,
+         1,
+         2,
+         2
+        ],
+        "rank": 3,
+        "usd": 6,
+        "contrib": "Tatum contributed to the topic selection and early research on safety stock. Those sources were useful.",
+        "improve": "Tatum should keep the team informed when outside commitments get in the way. Delivering even a partial literature review would have helped."
+       },
+       "self": "I collected and cleaned the demand data, built the forecast model, and wrote most of the literature review after Tatum stopped participating.",
+       "conf": "I ended up doing two people's work. I would like that reflected somehow."
+      },
+      "Tatum Benchmark": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 34,
+        "contrib": "Quinn led the team and made the simulation work. Quinn kept everyone organized.",
+        "improve": "Quinn could check in with members who fall behind. A direct message would help."
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Reese ran the simulation and made the charts. The results section was strong.",
+        "improve": "Reese could share the simulation files earlier. That would let others learn the model."
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Sawyer built the forecast and finished the literature review. Sawyer worked very hard.",
+        "improve": "Sawyer could explain the data steps to others. Sharing the cleaning process would help."
+       },
+       "Tatum Benchmark": {
+        "r": [
+         4,
+         3,
+         4,
+         3
+        ],
+        "rank": 3,
+        "usd": 0
+       },
+       "self": "I helped choose the topic and researched safety stock in the first three weeks.",
+       "conf": "I had a work schedule conflict for six weeks and did not tell my team. I know I let them down and I am sorry."
+      }
+     }
+    }
+   ],
+   "leave_empty": []
+  },
+  {
+   "eval_no": "2",
+   "title": "Peer Evaluation — Final",
+   "opens_days": -2,
+   "closes_days": 30,
+   "teams": [
+    {
+     "team": "Aspen",
+     "names": [
+      "Casey Samplefield",
+      "Jordan Testwell",
+      "Morgan Demoski",
+      "Riley Placeholder"
+     ],
+     "answers": {
+      "Jordan Testwell": {
+       "Jordan Testwell": {
+        "r": [
+         6,
+         7,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Casey Samplefield": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 35,
+        "contrib": "Casey built the demand forecasting spreadsheet and cleaned three years of order data before anyone else had started. Her charts became the backbone of our final report and presentation.",
+        "improve": "Casey could share her analysis earlier in the week so the rest of us have time to review it. A short walkthrough of the model at our Tuesday meeting would help everyone use it."
+       },
+       "Riley Placeholder": {
+        "r": [
+         6,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 34,
+        "contrib": "Riley wrote the process improvement section and edited the whole report so it read in one voice. His interview notes from the warehouse manager gave us our best evidence.",
+        "improve": "Riley should speak up more during meetings, because his ideas were often better than the ones we went with. Volunteering to lead one section of the presentation would be a good next step."
+       },
+       "Morgan Demoski": {
+        "r": [
+         6,
+         5,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 31,
+        "contrib": "After the midterm Morgan took full ownership of the cost section and delivered it two days early. Morgan also ran our final rehearsal timer and gave useful notes on pacing.",
+        "improve": "Morgan could keep the same level of engagement from the first week of the next project. Volunteering for an analysis task early would build on this progress."
+       },
+       "self": "I set up our weekly meeting schedule and shared task tracker, built the capacity model, and assembled the final report and slide deck. I also coordinated our practice run before the presentation.",
+       "conf": "The team worked well overall. Morgan's late cost section forced Casey and me to rework the budget the night before the deadline."
+      },
+      "Casey Samplefield": {
+       "Casey Samplefield": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Jordan Testwell": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 37,
+        "contrib": "Jordan organized the entire project, set up our task tracker, and built the capacity model that tied our analysis together. Jordan also led the practice presentation and gave each of us specific notes.",
+        "improve": "Jordan sometimes takes on too many tasks personally instead of delegating them. Assigning clearer owners for each deliverable would spread the workload and reduce last-minute pressure."
+       },
+       "Riley Placeholder": {
+        "r": [
+         6,
+         6,
+         7,
+         5
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Riley conducted the warehouse interview and turned the notes into a clear current-state process map. His editing made our report much more readable and professional.",
+        "improve": "Riley could check in with the group more often between meetings. Posting short progress updates in our team chat would help us coordinate the sections he is responsible for."
+       },
+       "Morgan Demoski": {
+        "r": [
+         6,
+         5,
+         6,
+         5
+        ],
+        "rank": 3,
+        "usd": 30,
+        "contrib": "Morgan rebuilt the cost calculations correctly and attended every meeting in the second half. The supplier cost table Morgan prepared went straight into the final report.",
+        "improve": "Morgan could share drafts earlier so the team can review them before deadlines. Asking questions sooner would help Morgan avoid rework."
+       },
+       "self": "I collected and cleaned the order history data, built the demand forecast spreadsheet, and produced most of the charts in the report. I also rebuilt the cost calculations when we found errors.",
+       "conf": "Jordan carried a lot of the coordination load. I would like Morgan to be more engaged on the next project."
+      },
+      "Riley Placeholder": {
+       "Riley Placeholder": {
+        "r": [
+         5,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Jordan Testwell": {
+        "r": [
+         7,
+         7,
+         6,
+         7
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Jordan kept us on schedule with a weekly plan and built the capacity model we presented. Jordan also assembled the final report and made sure every section was formatted consistently.",
+        "improve": "Jordan could give the rest of us more time to review drafts before they are submitted. Sharing the assembled report a day earlier would let us catch small errors."
+       },
+       "Casey Samplefield": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Casey turned a messy order data file into a reliable demand forecast and created clear charts for the report. Her analysis gave our recommendations real numerical support.",
+        "improve": "Casey could explain her spreadsheet logic in a short written note so others can update it. Documenting the formulas would make the model easier for the team to maintain."
+       },
+       "Morgan Demoski": {
+        "r": [
+         6,
+         6,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 31,
+        "contrib": "Morgan was much more engaged after the midterm and delivered the cost section on time. Morgan's slide template and cost table made our final presentation stronger.",
+        "improve": "Morgan could speak up more in meetings now that the work is strong. Presenting one section next time would be a natural next step."
+       },
+       "self": "I interviewed the warehouse manager, wrote the process improvement section, drew the current-state process map, and edited the full report for clarity and consistency.",
+       "conf": "Morgan missed two meetings without telling us in advance. Otherwise the team communicated well."
+      },
+      "Morgan Demoski": {
+       "Jordan Testwell": {
+        "r": [
+         7,
+         7,
+         6,
+         7
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Jordan organized every meeting, built the capacity model, and assembled the final report and slide deck. Jordan also helped me plan the cost section after the midterm.",
+        "improve": "Jordan could delegate more of the final formatting work so it does not all land on one person. Assigning a reviewer for each section would help."
+       },
+       "Casey Samplefield": {
+        "r": [
+         6,
+         6,
+         7,
+         6
+        ],
+        "rank": 2,
+        "usd": 34,
+        "contrib": "Casey built the demand forecast and the charts, and checked my cost calculations line by line. Her data work was the foundation of our recommendations.",
+        "improve": "Casey could walk the team through the forecast model earlier in the project. A short demo at a meeting would let others update it."
+       },
+       "Riley Placeholder": {
+        "r": [
+         6,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 30,
+        "contrib": "Riley wrote the process improvement section and edited the whole report so it read clearly. Riley's warehouse interview gave us our strongest evidence.",
+        "improve": "Riley could share ideas more often in meetings, because they were usually good ones. Leading one discussion would help the team hear them."
+       },
+       "Morgan Demoski": {
+        "r": [
+         5,
+         5,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 0
+       },
+       "self": "After the midterm I took over the cost section, rebuilt the cost calculations, prepared the supplier cost table, and attended every meeting.",
+       "conf": "The midterm feedback was fair. I worked to improve in the second half of the project."
+      }
+     }
+    },
+    {
+     "team": "Birch",
+     "names": [
+      "Avery Mockford",
+      "Blake Specimen",
+      "Dana Prototype",
+      "Emerson Templeton"
+     ],
+     "answers": {
+      "Avery Mockford": {
+       "Avery Mockford": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 34,
+        "contrib": "Blake designed our customer survey and analyzed the 120 responses, which gave the recommendations their evidence. Blake also kept clear meeting notes that everyone relied on.",
+        "improve": "Blake could share survey results in smaller pieces as they come in rather than all at once. That would let the rest of us start writing our sections sooner."
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Dana built the process flow diagrams and wrote the methods section with careful citations. Her diagrams made our presentation much easier to follow.",
+        "improve": "Dana could volunteer for the presentation itself next time, because she understands the process better than any of us. Practicing one slide with the team would build confidence."
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         6,
+         5,
+         6
+        ],
+        "rank": 3,
+        "usd": 33,
+        "contrib": "Emerson negotiated access to the campus dining operation and arranged both site visits. Emerson also drafted the executive summary and proofread the final report.",
+        "improve": "Emerson could post updates in our team chat between meetings so we know where tasks stand. A quick message when a draft is ready would help us plan reviews."
+       },
+       "self": "I coordinated our schedule, built the capacity spreadsheet, and wrote the recommendations section with the team's input.",
+       "conf": "This was a very good team. Everyone did their part and we resolved disagreements quickly."
+      },
+      "Blake Specimen": {
+       "Avery Mockford": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 33,
+        "contrib": "Avery kept the project on schedule and built the capacity spreadsheet that drove our analysis. Avery also wrote the recommendations section and connected it clearly to our data.",
+        "improve": "Avery could delegate more of the formatting work instead of doing it late at night. Assigning a final reviewer each week would spread that load across the team."
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 34,
+        "contrib": "Dana produced the process flow diagrams and the methods section, and her careful editing caught several errors in our data tables. Her work raised the quality of the whole report.",
+        "improve": "Dana could speak up earlier when she disagrees with a decision, since her concerns usually turned out to be right. Raising them at the meeting would save rework."
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         6,
+         6,
+         5
+        ],
+        "rank": 3,
+        "usd": 33,
+        "contrib": "Emerson arranged our site visits and interviewed the dining operations manager. The interview notes Emerson prepared gave us the problem statement for the project.",
+        "improve": "Emerson could respond to team messages a little faster, especially in the final week. Setting a daily check-in time would make coordination easier."
+       },
+       "self": "I designed and ran the customer survey, analyzed the responses, and took notes at every team meeting.",
+       "conf": "No concerns. Emerson was busy with work in the last week but still delivered."
+      },
+      "Dana Prototype": {
+       "Avery Mockford": {
+        "r": [
+         6,
+         7,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 35,
+        "contrib": "Avery organized our timeline and the capacity spreadsheet, and kept the team focused when we drifted. Avery's recommendations section tied all of our analysis together.",
+        "improve": "Avery could give drafts to the team a day earlier so we have time to review them. Building review time into the schedule would reduce last-minute edits."
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Blake created and analyzed the customer survey and prepared clear charts of the results. Blake's meeting notes kept us organized and accountable.",
+        "improve": "Blake could explain the survey analysis steps in a short document so others can check the numbers. That would make the results easier to defend in the presentation."
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         5,
+         6,
+         6
+        ],
+        "rank": 3,
+        "usd": 32,
+        "contrib": "Emerson secured our site visits, conducted the manager interview, and drafted the executive summary. Emerson's proofreading improved the final report.",
+        "improve": "Emerson could take on one analysis task next time to balance the workload. Pairing with Blake on the survey data would be a good way to start."
+       },
+       "self": "I created the process flow diagrams, wrote the methods section, and edited the data tables for accuracy.",
+       "conf": "Great team. No issues to report."
+      },
+      "Emerson Templeton": {
+       "Avery Mockford": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 34,
+        "contrib": "Avery kept our schedule, built the capacity spreadsheet, and wrote the recommendations section. Avery made sure every deadline was met.",
+        "improve": "Avery could hand off some formatting work instead of finishing it late at night. Asking for help in the last week would spread the load."
+       },
+       "Blake Specimen": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Blake designed and analyzed the customer survey and kept detailed meeting notes. Blake's charts made the survey results easy to understand.",
+        "improve": "Blake could share partial survey results sooner so others can start writing. Posting interim numbers in the chat would help."
+       },
+       "Dana Prototype": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Dana created the process flow diagrams and the methods section, and her editing caught errors in the data tables. Her work raised the quality of the report.",
+        "improve": "Dana could take a speaking role in the final presentation. She understands the process better than anyone on the team."
+       },
+       "Emerson Templeton": {
+        "r": [
+         6,
+         6,
+         6,
+         5
+        ],
+        "rank": 3,
+        "usd": 0
+       },
+       "self": "I arranged our site visits, interviewed the dining operations manager, drafted the executive summary, and proofread the final report.",
+       "conf": "Sorry I missed the midterm evaluation. The team has been great."
+      }
+     }
+    },
+    {
+     "team": "Cedar",
+     "names": [
+      "Finley Draftworth",
+      "Harper Simulus",
+      "Kendall Fauxman",
+      "Logan Exampleton"
+     ],
+     "answers": {
+      "Finley Draftworth": {
+       "Finley Draftworth": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Harper Simulus": {
+        "r": [
+         7,
+         7,
+         6,
+         7
+        ],
+        "rank": 1,
+        "usd": 38,
+        "contrib": "Harper built the full cost model and rebuilt it when the client changed the scope. Harper also presented the financial section and answered every question from the panel.",
+        "improve": "Harper could ask for help sooner when the workload spikes instead of taking everything on. Splitting the model into parts others can update would reduce the pressure."
+       },
+       "Kendall Fauxman": {
+        "r": [
+         5,
+         5,
+         5,
+         5
+        ],
+        "rank": 2,
+        "usd": 30,
+        "contrib": "Kendall researched the supplier options and wrote the comparison table in our report. Kendall's research found the supplier we ended up recommending.",
+        "improve": "Kendall could keep disagreements about tasks inside our meetings instead of in the group chat. Talking them through face to face would keep the team calmer."
+       },
+       "Logan Exampleton": {
+        "r": [
+         5,
+         6,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 32,
+        "contrib": "Logan formatted the report, built the slide deck, and kept our shared folder organized. Logan's slides looked professional and consistent.",
+        "improve": "Logan could contribute more to the analysis rather than mainly the formatting. Taking ownership of one data section would deepen Logan's role."
+       },
+       "self": "I led our weekly meetings, wrote the implementation plan, and coordinated with the client contact.",
+       "conf": "Kendall and Harper clashed over the budget section and it got tense in the group chat. Harper's work was strong throughout."
+      },
+      "Harper Simulus": {
+       "Finley Draftworth": {
+        "r": [
+         7,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Finley ran our meetings, wrote the implementation plan, and handled every conversation with the client. Finley kept the team calm when the scope changed.",
+        "improve": "Finley could set firmer deadlines for drafts so the final week is less rushed. A shared calendar with due dates would help everyone plan."
+       },
+       "Harper Simulus": {
+        "r": [
+         6,
+         6,
+         7,
+         6
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Kendall Fauxman": {
+        "r": [
+         6,
+         6,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 31,
+        "contrib": "Kendall's supplier research identified the supplier we recommended, and Kendall rewrote the comparison table with clearer criteria. Kendall handled disagreements much better after the midterm.",
+        "improve": "Kendall could keep raising concerns at meetings rather than in the group chat. That change made a real difference this time."
+       },
+       "Logan Exampleton": {
+        "r": [
+         6,
+         6,
+         5,
+         5
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Logan built our slide deck and formatted the final report so it looked polished. Logan also organized our shared files so nothing was lost.",
+        "improve": "Logan could take a larger share of the analysis next time. Reviewing the cost model with me would be a good place to start."
+       },
+       "self": "I built and rebuilt the cost model, wrote the financial analysis, and presented the financial section.",
+       "conf": "There was some conflict with Kendall over the budget. I tried to resolve it, but it affected the team for about a week."
+      },
+      "Kendall Fauxman": {
+       "Finley Draftworth": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Finley led the meetings and wrote the implementation plan. Finley handled the client well.",
+        "improve": "Finley could have stepped in sooner when the budget section went off track. Making a decision quickly would have saved us time."
+       },
+       "Harper Simulus": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 34,
+        "contrib": "Harper rebuilt the cost model after the scope change and presented the financial section clearly. Harper also walked me through the budget assumptions after our disagreement.",
+        "improve": "Harper could keep explaining changes to shared sections before making them, as Harper did in the second half. That habit kept the team running smoothly."
+       },
+       "Kendall Fauxman": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Logan Exampleton": {
+        "r": [
+         5,
+         5,
+         5,
+         5
+        ],
+        "rank": 3,
+        "usd": 30,
+        "contrib": "Logan made the slides and formatted the report. The deck looked good.",
+        "improve": "Logan could do more of the actual analysis. Picking one section to own would help."
+       },
+       "self": "I researched the suppliers, wrote the supplier comparison, and pushed the team to revisit the budget assumptions.",
+       "conf": "Harper and I talked through the budget conflict and the second half went much better."
+      },
+      "Logan Exampleton": {
+       "Finley Draftworth": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 1,
+        "usd": 35,
+        "contrib": "Finley organized the team, ran the meetings, and wrote the implementation plan. Finley was our main contact with the client and handled the scope change well.",
+        "improve": "Finley could share meeting agendas a day in advance so we come prepared. That would make our meetings shorter and more focused."
+       },
+       "Harper Simulus": {
+        "r": [
+         7,
+         7,
+         7,
+         6
+        ],
+        "rank": 1,
+        "usd": 36,
+        "contrib": "Harper built and rebuilt the cost model and delivered the financial presentation. Harper's analysis was the strongest part of our final report.",
+        "improve": "Harper could explain changes to shared sections before making them. A short note in the chat when editing someone else's work would avoid conflict."
+       },
+       "Kendall Fauxman": {
+        "r": [
+         5,
+         5,
+         5,
+         4
+        ],
+        "rank": 3,
+        "usd": 29,
+        "contrib": "Kendall researched the supplier options and wrote a clear comparison table. Kendall's research identified the supplier we recommended.",
+        "improve": "Kendall could handle disagreements more calmly and privately. Bringing concerns to Finley first would keep the group chat productive."
+       },
+       "Logan Exampleton": {
+        "r": [
+         5,
+         6,
+         6,
+         5
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "self": "I built the slide deck, formatted the report, and managed our shared folder and file versions.",
+       "conf": "The budget argument between Kendall and Harper was uncomfortable. I think Harper did most of the real analysis."
+      }
+     }
+    },
+    {
+     "team": "Douglas",
+     "names": [
+      "Quinn Dummington",
+      "Reese Trialby",
+      "Sawyer Pretendo",
+      "Tatum Benchmark"
+     ],
+     "answers": {
+      "Quinn Dummington": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 0
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 42,
+        "contrib": "Reese ran the inventory simulation and wrote the results section, including the sensitivity analysis. Reese's charts were the clearest in the report.",
+        "improve": "Reese could take the lead in one of our client meetings next time. Reese knows the analysis well enough to answer the hard questions."
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 40,
+        "contrib": "Sawyer collected the demand data, cleaned it, and built the forecast model that fed our simulation. Sawyer also covered most of Tatum's assigned tasks.",
+        "improve": "Sawyer could document the data cleaning steps so the forecast can be reproduced. A one-page note with the formulas would be enough."
+       },
+       "Tatum Benchmark": {
+        "r": [
+         4,
+         3,
+         4,
+         3
+        ],
+        "rank": 3,
+        "usd": 18,
+        "contrib": "Tatum returned for the last four weeks and completed the safety stock literature review. Tatum also built the appendix tables for the final report.",
+        "improve": "Tatum should keep the team informed about outside commitments from the start. Telling us early would have let us plan around the gap."
+       },
+       "self": "I led the project, built the simulation framework with Reese, wrote the introduction and conclusion, and delivered most of the final presentation.",
+       "conf": "Tatum disappeared after week three. Sawyer and I split Tatum's literature review between us."
+      },
+      "Reese Trialby": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 44,
+        "contrib": "Quinn led the whole project, set up the simulation framework, and delivered most of the final presentation. Quinn reorganized our plan when Tatum stopped attending.",
+        "improve": "Quinn could share more of the presentation with the rest of us to build our skills. Assigning each person a full section would help."
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         7,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 38,
+        "contrib": "Sawyer built the demand forecast and took over Tatum's literature review without complaint. Sawyer's data work made the simulation possible.",
+        "improve": "Sawyer could ask for help when taking on extra work instead of doing it all alone. Splitting the extra review with the team would have been fairer."
+       },
+       "Tatum Benchmark": {
+        "r": [
+         4,
+         3,
+         4,
+         4
+        ],
+        "rank": 3,
+        "usd": 18,
+        "contrib": "Tatum delivered the literature review and the appendix tables after returning. The review was well sourced and useful for our conclusion.",
+        "improve": "Tatum could check in weekly even during busy periods. A short message would keep everyone aligned."
+       },
+       "self": "I ran the inventory simulation, wrote the results and sensitivity analysis sections, and made the results charts.",
+       "conf": "Tatum did not respond to any messages after week three."
+      },
+      "Sawyer Pretendo": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 42,
+        "contrib": "Quinn coordinated the project from start to finish, built the simulation framework, and kept us on track after we lost a member. Quinn's presentation was excellent.",
+        "improve": "Quinn could build a little more slack into the schedule for surprises. Planning a buffer week would reduce stress at the end."
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 38,
+        "contrib": "Reese ran the simulation and wrote the results section with a careful sensitivity analysis. Reese's charts explained the findings clearly.",
+        "improve": "Reese could review other sections before submission, since Reese catches errors quickly. A final proofreading pass would improve the report."
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 0
+       },
+       "Tatum Benchmark": {
+        "r": [
+         5,
+         3,
+         4,
+         4
+        ],
+        "rank": 3,
+        "usd": 20,
+        "contrib": "Tatum finished the safety stock literature review and helped me check the forecast data. Tatum's late contributions were solid work.",
+        "improve": "Tatum could ask for help sooner when falling behind. Reaching out to the team would have avoided the long silence."
+       },
+       "self": "I collected and cleaned the demand data, built the forecast model, and wrote most of the literature review after Tatum stopped participating.",
+       "conf": "I ended up doing two people's work. I would like that reflected somehow."
+      },
+      "Tatum Benchmark": {
+       "Quinn Dummington": {
+        "r": [
+         7,
+         7,
+         7,
+         7
+        ],
+        "rank": 1,
+        "usd": 34,
+        "contrib": "Quinn led the team and made the simulation work. Quinn kept everyone organized.",
+        "improve": "Quinn could check in with members who fall behind. A direct message would help."
+       },
+       "Reese Trialby": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Reese ran the simulation and made the charts. The results section was strong.",
+        "improve": "Reese could share the simulation files earlier. That would let others learn the model."
+       },
+       "Sawyer Pretendo": {
+        "r": [
+         6,
+         6,
+         6,
+         6
+        ],
+        "rank": 2,
+        "usd": 33,
+        "contrib": "Sawyer built the forecast and finished the literature review. Sawyer worked very hard.",
+        "improve": "Sawyer could explain the data steps to others. Sharing the cleaning process would help."
+       },
+       "Tatum Benchmark": {
+        "r": [
+         5,
+         4,
+         5,
+         4
+        ],
+        "rank": 3,
+        "usd": 0
+       },
+       "self": "I returned for the final four weeks, completed the safety stock literature review, and built the appendix tables.",
+       "conf": "I told the team about my schedule this time and caught up on my share of the work."
+      }
+     }
+    }
+   ],
+   "leave_empty": [
+    "Morgan Demoski"
+   ],
+   "grading": {
+    "max_multiplier": 1.1
+   }
+  }
+ ]
+}
